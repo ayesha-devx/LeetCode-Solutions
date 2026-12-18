@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/ayesha-devx/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/ayesha-devx/LeetCode-Solutions/tree/master/0029-divide-two-integers) |
+| [2235-add-two-integers](https://github.com/ayesha-devx/LeetCode-Solutions/tree/master/2235-add-two-integers) |
 ## Bit Manipulation
 |  |
 | ------- |
