@@ -18,11 +18,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0030-substring-with-concatenation-of-all-words](https://github.com/ayesha-devx/LeetCode-Solutions/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0032-longest-valid-parentheses](https://github.com/ayesha-devx/LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0344-reverse-string](https://github.com/ayesha-devx/LeetCode-Solutions/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/ayesha-devx/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/ayesha-devx/LeetCode-Solutions/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/ayesha-devx/LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
+| [0392-is-subsequence](https://github.com/ayesha-devx/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 ## Backtracking
 |  |
 | ------- |
@@ -51,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/ayesha-devx/LeetCode-Solutions/tree/master/0031-next-permutation) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ayesha-devx/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0344-reverse-string](https://github.com/ayesha-devx/LeetCode-Solutions/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/ayesha-devx/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0977-squares-of-a-sorted-array](https://github.com/ayesha-devx/LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## String Matching
 |  |
